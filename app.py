@@ -275,4 +275,4 @@ with tabs[5]:
         st.download_button("⬇️ Download trends CSV", pd.DataFrame(rows).to_csv(index=False).encode("utf-8"), "trendradar_trends.csv", "text/csv")
     if st.session_state.saved_ideas:
         st.download_button("⬇️ Download production packages CSV", pd.DataFrame(st.session_state.saved_ideas).to_csv(index=False).encode("utf-8"), "trendradar_production_packages.csv", "text/csv")
-    st.caption("This version keeps working data in the app session. Export important work before closing."https://github.com/favorsomtochukwu2-rgb/trendradar-ai)
+    st.caption("This version keeps working data in the app session. Export important work before closing.")
